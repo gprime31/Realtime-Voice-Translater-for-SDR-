@@ -27,3 +27,5 @@ usage:
 5.	<img width="1912" height="1079" alt="2025-08-11_21-12" src="https://github.com/user-attachments/assets/edcf3374-823b-4108-bb59-ac9528daaef3" />
 
 Example Vid: https://www.youtube.com/watch?v=vN5WVLoXrsQ
+
+Requires Nvidia GPU for AI and Pulse Audio for WSL2.
